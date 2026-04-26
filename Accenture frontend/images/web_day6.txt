@@ -1,0 +1,243 @@
+--day6
+closure(no name / anonymous)
+  is a fun without the name 
+closure are nothing but functions which preserves data.
+Closure is a function along with his lexical environment .
+lexical environment will bind the data variables.
+It keeps the variable needed, it preserves the variable and uses it.
+A Closure is the combination of function bundled together(enclosed) with references to its surrounding state (lexical environment). 
+
+--eg
+ <script>
+    //lexical scoping
+    var g=22; //global 
+   var result=function(b, c, x){//para
+    var a=100;//local
+    document.write("g is " + g + "<br/>");
+    return a+b+c+x+g;
+   }
+   document.write("g is "+ g + "<br/>")
+   document.write(result(2,5,3));
+</script>
+--
+<script>
+    function outer(){
+        alert("this is outer function!!!")
+    let name="Priti Dalvi";
+    function inner(){
+        alert("this is inner function");
+        alert(name);
+    }
+	function inner2(){
+        alert("this is inner2 function");        
+    }
+    inner();
+    inner2();
+    }
+outer();
+===============================================
+HTML5
+it is composition of
+1 HTML
+2 CSS3
+3 JavaScript with new events
+
+--HTML5
+<!DOCTYPE html>
+
+--input types
+1 text
+2 button
+3 radio
+4 checkbox
+5 submit
+6 reset
+7 password
+..
+..
+
+html5
+--more
+<vidoe>
+<audio>
+<canvas>
+<svg>
+
+--input type
+<input type="email">
+
+1 url
+2 image
+3 number
+4 range 
+5 email
+6 date
+7 month
+8 week
+9 color
+10 file
+11 date
+12 pattern : used for the country code, 
+province id 
+pattern="[A-Z a-z]{4}[0-9]{3}
+12 search
+13 datetime-local
+14 time 
+
+====
+placeholder
+
+enter the country code<input pattern="[A-Z a-z]{4}[0-9{3}]"/> <br/>
+
+form validation 
+
+--required
+<audio>
+<video>
+<video src="video.mp4" controls height="200px" width="300px"
+    loop type="video/mp4" preload>
+
+  --eg
+   <video src="video.mp4" controls height="200px" width="300px"
+    loop type="video/mp4" preload>
+        the browser is not suuporting the video element
+    </video>  
+
+--attributes of video element 
+controls  : will display play, pause, vol , 
+autoplay  : optional : will play the video
+loop=2
+preload : will be loaded in the cache memory (faster playing the site) 
+=======
+
+video formats
+1 mp4
+2 ogg
+3 webm 
+
+==
+
+<audio controls>
+    <source src="pass.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+
+==
+<audio id="player" type="audio/mpeg"
+src="pass.mp3"></audio>
+<div> 
+  <button onclick="document.getElementById('player').play()">Play</button> 
+  <button onclick="document.getElementById('player').pause()">Pause</button> 
+  <button onclick="document.getElementById('player').volume += 0.1">Vol+ </button> 
+  <button onclick="document.getElementById('player').volume -= 0.1">Vol- </button> 
+</div>
+
+audio formats
+1 mp3
+2 ogg
+3 wav 
+
+==input_elements
+1 <datalist>  --> is like <select> ---<option>
+		drop down list
+2 <keygen> --> used data encryption
+3 <output> --> stores the complicated expression
+
+==geolocation
+  to check the location or position of the browser
+  latitude and longitude will be retrieved
+
+--new elements: semantic elements
+1. header
+2. footer
+3. main
+4. aside
+5. nav -->navigation--> hyperlink
+6. article
+7. section
+8. figure --> images
+9. figcaption
+
+----------------
+1 header
+2 main
+3 footer
+===
+<nav>
+<a href="a.html">click</a>
+<a href="b.html">click</a>
+<a href="c.html">click</a>
+<a href="d.html">click</a>
+</nav>
+
+==
+<figure>
+	<figcaption>caption</figcaption>
+    <img src="image1.jpg" height="100" width="150"/><br/>
+    <img src="image2.jpg" height="100" width="150"/><br/>
+    <img src="image3.jpg" height="100" width="150"/><br/>
+</figure>
+
+--assignment 
+using the semantic elements : header, footer, main , aside, figure ,<figcaption> , <nav>
+ in your project
+use video 
+
+
+<article>
+	<section>  pgacp dac <section>
+	<section>  ai  <section>
+
+</article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
